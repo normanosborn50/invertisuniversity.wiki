@@ -13,4 +13,6 @@ Job Opportunities: A degree from a leading college gives a lot of boost to your 
 
 Cost of Education: Most of the Indian students enrolling for higher studies are from low to moderate income background. Cost of higher education is a big factor for them to select a particular university. It is a fact that the private colleges are little bit costlier but student loan facilities make it easier even for the poor chaps to advance their studies in the Top MCA College in UP, no matter if it is private. 
 
-Invertisuniversity.ac.in is a  in Uttar Pradesh and regarded as the best university in India. This institute is also among the leading Indian universities. Visit their website to know what courses they offer. 
+Invertisuniversity.ac.in is a top ten universities in up in Uttar Pradesh and regarded as the best university in India. This institute is also among the leading Indian universities. Visit their website to know what courses they offer. 
+
+http://www.invertisuniversity.ac.in
